@@ -295,21 +295,11 @@ p {
     float: right;
     margin: -0.5rem 0 1.5rem 2rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.headshot:hover {
-    transform: scale(1.05);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
 }
 
 /* Dark theme headshot */
 [data-theme="dark"] .headshot {
     box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
-}
-
-[data-theme="dark"] .headshot:hover {
-    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.15);
 }
 
 /* Section Break */
